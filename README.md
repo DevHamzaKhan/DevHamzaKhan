@@ -4,11 +4,11 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=DevHamzaKhan&label=Profile views&color=0e75b6&style=flat" alt="DevHamzaKhan" /> </p>
 
-- 🔭 I'm currently working on **Future of EdTech through personalized learning**
+- 🔭 I'm currently working on **the future of EdTech through personalized learning**
 
-- 🌱 I'm currently learning **Adaptive learning engineering and consumer app distribution**
+- 🌱 I'm currently learning **adaptive learning engineering and consumer app distribution**
 
-- 👯 I'm looking to collaborate on **Startups in the consumer space**
+- 👯 I'm looking to collaborate on **startups in the consumer space**
 
 - 📫 How to reach me **hamzakhandev7@gmail.com**
 
