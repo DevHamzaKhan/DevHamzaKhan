@@ -23,4 +23,4 @@
 
 ### Stack
 
-<img src="https://skillicons.dev/icons?i=js,ts,py,java,c,cpp,ruby,bash,html,css,react,nextjs,nodejs,express,rails,fastapi,django,flask,spring,graphql,tailwind,vue,svelte,postgres,mysql,mongodb,supabase,firebase,redis,pytorch,tensorflow,matlab,git,githubactions,docker,aws,gcp,vercel,postman,figma,androidstudio,unity,unreal,blender&perline=11" />
+<img src="https://skillicons.dev/icons?i=js,ts,py,java,c,cpp,ruby,bash,html,css,react,nextjs,nodejs,express,rails,fastapi,django,flask,spring,graphql,tailwind,vue,svelte,postgres,mysql,mongodb,supabase,firebase,redis,pytorch,tensorflow,matlab,git,githubactions,docker,aws,gcp,vercel,postman,figma,androidstudio,unity,unreal,blender" />
