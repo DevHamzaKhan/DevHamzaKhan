@@ -2,27 +2,44 @@
 
 Founder and engineer · CS @ Waterloo · BBA @ Laurier
 
-Co-founder & CEO of [BrainBranch](https://brainbranch.app). We build consumer apps, now at **100k+ downloads** and **20M+ views**.
-
-**[hamzak.dev](https://www.hamzak.dev)** · [LinkedIn](https://linkedin.com/in/hamzakhan197) · [X](https://x.com/DevHamzaKhan) · [Email](mailto:h333khan@uwaterloo.ca)
-
 ### Building
 
-| Project | What it is | Stack |
-|---|---|---|
-| [Knomi](https://www.knomilearning.com) | One-on-one AI math tutor · 1,500+ users | Next.js, Supabase, Anthropic API |
-| [Cuttr](https://cuttrai.app) | AI haircut analysis · 100k+ downloads, $10k+ revenue | Expo, React Native, Next.js |
-| [Dojii](https://dojii.app) | Brain training games for iPhone · 5.0 on the App Store | Expo, React Native |
-| [Cerevolt](https://cerevolt.vercel.app) | AI desktop distraction blocker · Founder University | Electron, Next.js, Python |
+- **[Knomi](https://www.knomilearning.com)**: one-on-one AI math tutor with 1,500+ users
+- **[Cuttr](https://cuttrai.app)**: AI haircut analysis with 100k+ downloads and $10k+ revenue
+- **[Dojii](https://dojii.app)**: brain training games for iPhone, rated 5.0 on the App Store
+- **[Cerevolt](https://cerevolt.vercel.app)**: AI desktop distraction blocker, part of Founder University
 
 ### Previously
 
-Research at **Stanford** on how LLMs remember user data · SWE at **General Learning** (YC F24) and **Ultra** (YC W24) · Tech Director at **Gen AI Genesis** · ML intern at **STEM-Away** working on graph neural networks
+- **Stanford**: research on how frontier LLMs remember and update user data
+- **General Learning** (YC F24): Software Engineer, EdTech for 500k+ students
+- **Ultra** (YC W24): Software Engineer on the college prep platform
+- **Gen AI Genesis**: Tech Director for Canada's largest AI hackathon
+- **Hackathons Canada**: Software Engineer, platform for 3,000+ members
+- **STEM-Away**: ML intern working on graph neural networks for gene-disease prediction
 
 ### Wins
 
-Hack the North Expo Track '26 · ETHGlobal @ Hack the North '24 · MLH @ Hack the 6ix '24 · USACO Silver
+- Expo Track Winner at Hack the North 2026
+- ETHGlobal Winner at Hack the North 2024
+- MLH Winner at Hack the 6ix 2024
+- 1st Place at the Saint Lawrence Coding Contest 2024
+- USACO Silver
 
 ### Stack
 
-<img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,py,postgres,supabase,docker,aws,pytorch" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,svelte,tailwind,nodejs,express,docker,postgres,supabase,mongodb,mysql,redis,firebase,figma" />
+</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,django,flask,fastapi,java,spring,cpp,aws,gcp,androidstudio,git,pytorch,tensorflow,unity,unreal,blender" />
+</p>
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" width="40" height="40" alt="Jupyter" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="40" height="40" alt="NumPy" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="40" height="40" alt="pandas" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="40" height="40" alt="matplotlib" />
+  <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" width="40" height="40" alt="Streamlit" />
+  <img src="https://skillicons.dev/icons?i=matlab" width="40" height="40" alt="MATLAB" />
+  <img src="https://cdn.simpleicons.org/framer/0055FF" width="40" height="40" alt="Framer" />
+</p>
