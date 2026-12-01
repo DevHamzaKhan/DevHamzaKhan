@@ -1,13 +1,8 @@
-# Hamza Khan
-
-Founder and engineer · CS @ Waterloo · BBA @ Laurier
-
 ### Building
 
 - **[Knomi](https://www.knomilearning.com)**: one-on-one AI math tutor with 1,500+ users
 - **[Cuttr](https://cuttrai.app)**: AI haircut analysis with 100k+ downloads and $10k+ revenue
-- **[Dojii](https://dojii.app)**: brain training games for iPhone, rated 5.0 on the App Store
-- **[Cerevolt](https://cerevolt.vercel.app)**: AI desktop distraction blocker, part of Founder University
+- **[Dojii](https://dojii.app)**: brain training games for iPhone, rated 4.5 on the App Store
 
 ### Previously
 
