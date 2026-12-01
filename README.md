@@ -23,18 +23,4 @@
 
 ### Stack
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,svelte,tailwind,nodejs,express,docker,postgres,supabase,mongodb,mysql,redis,firebase,figma" />
-</p>
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=py,django,flask,fastapi,java,spring,cpp,aws,gcp,androidstudio,git,pytorch,tensorflow,unity,unreal,blender" />
-</p>
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" width="40" height="40" alt="Jupyter" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="40" height="40" alt="NumPy" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="40" height="40" alt="pandas" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="40" height="40" alt="matplotlib" />
-  <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" width="40" height="40" alt="Streamlit" />
-  <img src="https://skillicons.dev/icons?i=matlab" width="40" height="40" alt="MATLAB" />
-  <img src="https://cdn.simpleicons.org/framer/0055FF" width="40" height="40" alt="Framer" />
-</p>
+<img src="https://skillicons.dev/icons?i=js,ts,py,java,c,cpp,ruby,bash,html,css,react,nextjs,nodejs,express,rails,fastapi,django,flask,spring,graphql,tailwind,vue,svelte,postgres,mysql,mongodb,supabase,firebase,redis,pytorch,tensorflow,matlab,git,githubactions,docker,aws,gcp,vercel,postman,figma,androidstudio,unity,unreal,blender&perline=11" />
